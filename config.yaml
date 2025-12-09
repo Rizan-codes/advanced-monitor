@@ -1,0 +1,19 @@
+port: 3000
+
+auth:
+  token: "CHANGE_ME_123"
+
+monitor:
+  interval_seconds: 30
+  timeout_ms: 5000
+
+sites:
+  - id: "google"
+    url: "https://www.google.com"
+  - id: "github"
+    url: "https://github.com"
+alerts:
+  webhook:
+    enabled: true
+    url: "https://example.com/webhook"
+    failure_threshold: 3
